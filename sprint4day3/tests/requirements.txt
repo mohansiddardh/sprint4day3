@@ -1,0 +1,6 @@
+pyautogui
+pygetwindow
+psutil
+requests
+schedule
+pytest
